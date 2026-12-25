@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 318" width="900" height="318" role="img" aria-label="Rift — Docker-free low-RAM local development environment manager built with Rust and Tauri v2">
+  <defs>
+    <linearGradient id="rift-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FF4D42"/>
+    </linearGradient>
+    <linearGradient id="ram-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="rift-glow" cx="18%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="rift-clip">
+      <rect x="1" y="1" width="898" height="316" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      .dot-live { animation: pulse 2s ease-in-out infinite; }
+      .dot-live-2 { animation: pulse 2.4s ease-in-out 0.4s infinite; }
+      .dot-live-3 { animation: pulse 2.1s ease-in-out 0.8s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#rift-clip)">
+    <rect x="0" y="0" width="900" height="318" fill="#161B22"/>
+    <rect x="0" y="0" width="900" height="318" fill="url(#rift-glow)"/>
+
+    <!-- LEFT COLUMN: Project Story & Stack -->
+    <rect x="30" y="26" width="144" height="24" rx="12" fill="#2B1B12" stroke="#6B3818" stroke-width="1"/>
+    <text x="102" y="42" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#FB923C">⚡ FLAGSHIP PROJECT</text>
+
+    <rect x="182" y="26" width="228" height="24" rx="12" fill="#1B2230" stroke="#2E3A4D" stroke-width="1"/>
+    <text x="296" y="42" text-anchor="middle" class="mono" font-size="10.2" font-weight="600" fill="#D0D9E6">PRIVATE · OPEN-SOURCE SOON</text>
+
+    <!-- Rift Emblem + Name -->
+    <rect x="30" y="66" width="44" height="44" rx="12" fill="url(#rift-accent)"/>
+    <path d="M 55 75 L 44 90 L 52 90 L 49 102 L 61 86 L 53 86 Z" fill="#FFFFFF"/>
+
+    <text x="88" y="96" class="sans" font-size="34" font-weight="800" fill="#F0F6FC" letter-spacing="-0.8">Rift</text>
+    <rect x="156" y="74" width="56" height="22" rx="6" fill="#2B1418" stroke="#6E2326" stroke-width="1"/>
+    <text x="184" y="89" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF4D42">v0.4</text>
+
+    <!-- Bilingual subtitle -->
+    <text x="30" y="136" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Docker-free, low-RAM local dev environment</text>
+    <text x="30" y="157" class="sans" font-size="13" fill="#9CA7B8">Docker&apos;sız, düşük RAM tüketen yerel geliştirme yöneticisi</text>
+
+    <!-- Tech pills Row 1 -->
+    <rect x="30" y="178" width="66" height="25" rx="6" fill="#2B1B12" stroke="#6B3818" stroke-width="1"/>
+    <text x="63" y="194.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#FB923C">Rust</text>
+
+    <rect x="104" y="178" width="84" height="25" rx="6" fill="#102332" stroke="#1E4B6B" stroke-width="1"/>
+    <text x="146" y="194.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#38BDF8">Tauri v2</text>
+
+    <rect x="196" y="178" width="84" height="25" rx="6" fill="#102332" stroke="#1E4B6B" stroke-width="1"/>
+    <text x="238" y="194.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#38BDF8">React 19</text>
+
+    <rect x="288" y="178" width="102" height="25" rx="6" fill="#1B2230" stroke="#2E3A4D" stroke-width="1"/>
+    <text x="339" y="194.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#D0D9E6">TypeScript</text>
+
+    <!-- Tech pills Row 2 -->
+    <rect x="30" y="211" width="104" height="25" rx="6" fill="#1B2230" stroke="#2E3A4D" stroke-width="1"/>
+    <text x="82" y="227.5" text-anchor="middle" class="mono" font-size="11" fill="#D0D9E6">Tailwind v4</text>
+
+    <rect x="142" y="211" width="76" height="25" rx="6" fill="#1B2230" stroke="#2E3A4D" stroke-width="1"/>
+    <text x="180" y="227.5" text-anchor="middle" class="mono" font-size="11" fill="#D0D9E6">SQLite</text>
+
+    <rect x="226" y="211" width="118" height="25" rx="6" fill="#0E261E" stroke="#1B5542" stroke-width="1"/>
+    <text x="285" y="227.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#34D399">Caddy HTTPS</text>
+
+    <!-- Security / Engineering footer strip -->
+    <line x1="30" y1="254" x2="412" y2="254" stroke="#21262D" stroke-width="1"/>
+    <text x="30" y="276" class="mono" font-size="10.8" fill="#7D8A9C">✓ SHA-256 Verified Downloads · Strict 127.0.0.1 Bind</text>
+    <text x="30" y="295" class="mono" font-size="10.8" fill="#7D8A9C">✓ Laravel Queue/Reverb · Multi-Node · Flutter &amp; Expo</text>
+
+    <!-- RIGHT COLUMN: Miniature Rift App UI Window -->
+    <g transform="translate(444, 24)">
+      <rect x="0" y="0" width="428" height="270" rx="14" fill="#0F141C" stroke="#30363D" stroke-width="1.2"/>
+      <path d="M 0 14 Q 0 0 14 0 L 414 0 Q 428 0 428 14 L 428 38 L 0 38 Z" fill="#1C2330"/>
+      <line x1="0" y1="38" x2="428" y2="38" stroke="#30363D" stroke-width="1"/>
+      <rect x="14" y="10" width="18" height="18" rx="4.5" fill="url(#rift-accent)"/>
+      <path d="M 24.5 13 L 19.5 19.5 L 23 19.5 L 21.5 25 L 26.5 18.2 L 23.2 18.2 Z" fill="#FFFFFF"/>
+      <text x="40" y="23.5" class="sans" font-size="12.5" font-weight="700" fill="#F0F6FC">Rift Control Center</text>
+      <rect x="298" y="9" width="116" height="20" rx="10" fill="#0E261E" stroke="#1B5542" stroke-width="1"/>
+      <circle cx="311" cy="19" r="3.5" fill="#34D399" class="dot-live"/>
+      <text x="321" y="22.8" class="mono" font-size="10" font-weight="600" fill="#34D399">Services Ready</text>
+
+      <!-- Service Item 1 -->
+      <rect x="14" y="50" width="400" height="48" rx="9" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+      <circle cx="30" cy="74" r="4.5" fill="#34D399" class="dot-live"/>
+      <text x="44" y="70" class="sans" font-size="12.5" font-weight="700" fill="#F0F6FC">PHP 8.5 + OPcache · Laravel Runtime</text>
+      <text x="44" y="87" class="mono" font-size="10" fill="#9CA7B8">queue:work · schedule:work · Reverb WSS · Xdebug</text>
+      <rect x="354" y="62" width="48" height="22" rx="6" fill="#2B1418" stroke="#6E2326" stroke-width="1"/>
+      <text x="378" y="76.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="700" fill="#FF4D42">ACTIVE</text>
+
+      <!-- Service Item 2 -->
+      <rect x="14" y="106" width="400" height="48" rx="9" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+      <circle cx="30" cy="130" r="4.5" fill="#38BDF8" class="dot-live-2"/>
+      <text x="44" y="126" class="sans" font-size="12.5" font-weight="700" fill="#F0F6FC">Caddy Reverse Proxy &amp; Local TLS</text>
+      <text x="44" y="143" class="mono" font-size="10" fill="#9CA7B8">https://*.test · *.localhost · Vite · Bun · Next</text>
+      <rect x="354" y="118" width="48" height="22" rx="6" fill="#102332" stroke="#1E4B6B" stroke-width="1"/>
+      <text x="378" y="132.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="700" fill="#38BDF8">HTTPS</text>
+
+      <!-- Service Item 3 -->
+      <rect x="14" y="162" width="400" height="48" rx="9" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+      <circle cx="30" cy="186" r="4.5" fill="#FB923C" class="dot-live-3"/>
+      <text x="44" y="182" class="sans" font-size="12.5" font-weight="700" fill="#F0F6FC">PostgreSQL · MySQL · Redis · Mailpit</text>
+      <text x="44" y="199" class="mono" font-size="10" fill="#9CA7B8">Meilisearch · Multi-Node (20–26) · Atomic .env</text>
+      <rect x="354" y="174" width="48" height="22" rx="6" fill="#2B1B12" stroke="#6B3818" stroke-width="1"/>
+      <text x="378" y="188.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="700" fill="#FB923C">NATIVE</text>
+
+      <!-- Bottom Telemetry Bar -->
+      <rect x="14" y="220" width="400" height="36" rx="8" fill="#1C2330" stroke="#21262D" stroke-width="1"/>
+      <text x="26" y="236" class="mono" font-size="10" font-weight="600" fill="#9CA7B8">MEMORY FOOTPRINT (NO DOCKER VM)</text>
+      <text x="402" y="236" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#34D399">ULTRA-LOW · IDLE AUTO-STOP</text>
+      <rect x="26" y="243" width="376" height="5.5" rx="2.75" fill="#21262D"/>
+      <rect x="26" y="243" width="88" height="5.5" rx="2.75" fill="url(#ram-bar)"/>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="316" rx="18" fill="none" stroke="#30363D" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 286" width="900" height="286" role="img" aria-label="Telat Turan — Full-Stack Developer, Laravel Specialist, Rust and Modern Web Builder">
+  <defs>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4D42"/>
+      <stop offset="52%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4D42"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    <radialGradient id="glow-coral" cx="82%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#FF4D42" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FF4D42" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="14%" cy="88%" r="44%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#263040" opacity="0.55"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="284" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.88); }
+      }
+      @keyframes shimmer {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      .cursor { animation: blink 1.1s steps(1, end) infinite; }
+      .live-dot { transform-box: fill-box; transform-origin: center; animation: pulse 2.2s ease-in-out infinite; }
+      .accent-bar { animation: shimmer 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="900" height="286" fill="#0D1117"/>
+    <rect x="0" y="0" width="900" height="286" fill="url(#dot-grid)"/>
+    <rect x="0" y="0" width="900" height="286" fill="url(#glow-coral)"/>
+    <rect x="0" y="0" width="900" height="286" fill="url(#glow-cyan)"/>
+
+    <!-- Top gradient accent bar -->
+    <rect x="0" y="0" width="900" height="4" fill="url(#accent-grad)" class="accent-bar"/>
+
+    <!-- Subtle architectural corner ticks -->
+    <path d="M 20 34 L 20 20 L 34 20" fill="none" stroke="#30363D" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 880 252 L 880 266 L 866 266" fill="none" stroke="#30363D" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- LEFT COLUMN: Identity -->
+    <rect x="42" y="34" width="276" height="28" rx="14" fill="#0E261E" stroke="#1B5542" stroke-width="1"/>
+    <circle cx="58" cy="48" r="4.5" fill="#34D399" class="live-dot"/>
+    <text x="72" y="52.5" class="mono" font-size="11.5" font-weight="600" fill="#34D399" letter-spacing="0.6">FULL-STACK DEVELOPER · TÜRKİYE</text>
+
+    <text x="42" y="114" class="sans" font-size="46" font-weight="800" fill="#F0F6FC" letter-spacing="-1">Telat <tspan fill="url(#name-grad)">Turan</tspan></text>
+
+    <text x="42" y="148" class="sans" font-size="15.5" font-weight="600" fill="#F0F6FC">Laravel &amp; SaaS Specialist  ·  Rust &amp; Modern Web Builder</text>
+    <text x="42" y="172" class="sans" font-size="13.5" font-weight="400" fill="#9CA7B8">Bilgisayar Programcılığı  ·  Uçtan Uca Ölçeklenebilir Ürünler</text>
+
+    <line x1="42" y1="194" x2="495" y2="194" stroke="#21262D" stroke-width="1"/>
+
+    <!-- Signature stack pills (2 neat rows) -->
+    <g>
+      <rect x="42" y="210" width="118" height="26" rx="7" fill="#2B1418" stroke="#6E2326" stroke-width="1"/>
+      <text x="101" y="227" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#FF4D42">Laravel / PHP</text>
+
+      <rect x="168" y="210" width="142" height="26" rx="7" fill="#102332" stroke="#1E4B6B" stroke-width="1"/>
+      <text x="239" y="227" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#38BDF8">React · Next.js</text>
+
+      <rect x="318" y="210" width="116" height="26" rx="7" fill="#2B1B12" stroke="#6B3818" stroke-width="1"/>
+      <text x="376" y="227" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#FB923C">Rust · Tauri</text>
+
+      <rect x="42" y="244" width="114" height="24" rx="6" fill="#1B2230" stroke="#2E3A4D" stroke-width="1"/>
+      <text x="99" y="260" text-anchor="middle" class="mono" font-size="11" fill="#D0D9E6">Bun &amp; Node.js</text>
+
+      <rect x="164" y="244" width="154" height="24" rx="6" fill="#1B2230" stroke="#2E3A4D" stroke-width="1"/>
+      <text x="241" y="260" text-anchor="middle" class="mono" font-size="11" fill="#D0D9E6">PostgreSQL · MySQL</text>
+
+      <rect x="326" y="244" width="108" height="24" rx="6" fill="#1B2230" stroke="#2E3A4D" stroke-width="1"/>
+      <text x="380" y="260" text-anchor="middle" class="mono" font-size="11" fill="#D0D9E6">Docker · SaaS</text>
+    </g>
+
+    <!-- RIGHT COLUMN: Developer Terminal Card -->
+    <g transform="translate(524, 32)">
+      <rect x="0" y="0" width="336" height="224" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <path d="M 0 14 Q 0 0 14 0 L 322 0 Q 336 0 336 14 L 336 34 L 0 34 Z" fill="#1C2330"/>
+      <line x1="0" y1="34" x2="336" y2="34" stroke="#30363D" stroke-width="1"/>
+      <circle cx="18" cy="17" r="4.8" fill="#FF5F56"/>
+      <circle cx="34" cy="17" r="4.8" fill="#FFBD2E"/>
+      <circle cx="50" cy="17" r="4.8" fill="#27C93F"/>
+      <text x="168" y="21" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#7D8A9C">telat@studio — ~/workspace</text>
+
+      <text x="18" y="60" class="mono" font-size="12" fill="#34D399">$</text>
+      <text x="32" y="60" class="mono" font-size="12" font-weight="600" fill="#F0F6FC">whoami --role</text>
+      <text x="18" y="79" class="mono" font-size="11.5" fill="#9CA7B8">  Full-Stack Dev · SaaS Architect</text>
+
+      <text x="18" y="106" class="mono" font-size="12" fill="#34D399">$</text>
+      <text x="32" y="106" class="mono" font-size="12" font-weight="600" fill="#F0F6FC">stack --primary</text>
+      <text x="18" y="125" class="mono" font-size="11.5" fill="#FF4D42">  ★ Laravel &amp; PHP</text>
+      <text x="142" y="125" class="mono" font-size="11.5" fill="#7D8A9C">(Core Mastery)</text>
+      <text x="18" y="143" class="mono" font-size="11.5" fill="#38BDF8">  → React · Next.js · Bun · Node</text>
+
+      <text x="18" y="170" class="mono" font-size="12" fill="#34D399">$</text>
+      <text x="32" y="170" class="mono" font-size="12" font-weight="600" fill="#F0F6FC">rift --status</text>
+      <circle cx="24" cy="187" r="3.6" fill="#FB923C" class="live-dot"/>
+      <text x="36" y="191" class="mono" font-size="11.5" fill="#FB923C">Rift v0.4 · Rust + Tauri v2</text>
+
+      <text x="18" y="212" class="mono" font-size="12" fill="#34D399">$</text>
+      <text x="32" y="212" class="mono" font-size="11.5" fill="#7D8A9C">building next big thing...</text>
+      <rect x="228" y="201" width="7.5" height="13" rx="1.5" fill="#FF4D42" class="cursor"/>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="284" rx="18" fill="none" stroke="#30363D" stroke-width="1.2"/>
+</svg>
