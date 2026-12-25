@@ -16,7 +16,7 @@
 
 <br />
 
-<sub>🇹🇷 <b>Türkçe Sürüm</b> &nbsp;·&nbsp; 🌐 <a href="./README.md"><b>Çift Dilli Ana Profil (EN / TR)</b></a></sub>
+<sub>🇹🇷 <b>Türkçe Sürüm</b> &nbsp;·&nbsp; 🌐 <a href="https://github.com/telatturan"><b>Çift Dilli Ana Profil (EN / TR)</b></a></sub>
 
 </div>
 

@@ -16,7 +16,7 @@
 
 <br />
 
-<sub>🌐 <b>Bilingual Profile (EN / TR)</b> &nbsp;·&nbsp; 🇹🇷 <a href="./README.tr.md"><b>Tam Türkçe Sürüm (README.tr.md)</b></a></sub>
+<sub>🌐 <b>Bilingual Profile (EN / TR)</b> &nbsp;·&nbsp; 🇹🇷 <a href="https://github.com/telatturan/telatturan/blob/main/README.tr.md"><b>Tam Türkçe Sürüm (README.tr.md)</b></a></sub>
 
 </div>
 
