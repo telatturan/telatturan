@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Telat Turan — Full-Stack Developer, Laravel Specialist, Rust & Modern Web Builder" src="./assets/hero-dark.svg" width="100%" />
+  <img alt="Telat Turan — Full-Stack Developer" src="./assets/hero-dark.svg" width="100%" />
 </picture>
 
 <br /><br />
@@ -16,58 +16,58 @@
 
 <br />
 
-<sub>🌐 <b>Bilingual Profile (EN / TR)</b> &nbsp;·&nbsp; 🇹🇷 <a href="https://github.com/telatturan/telatturan/blob/main/README.tr.md"><b>Tam Türkçe Sürüm (README.tr.md)</b></a></sub>
+<sub><b>EN / TR</b> &nbsp;·&nbsp; <a href="https://github.com/telatturan/telatturan/blob/main/README.tr.md">Sadece Türkçe oku (README.tr.md)</a></sub>
 
 </div>
 
 <br />
 
-## 👋 About Me · Hakkımda
+## About Me · Hakkımda
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>🇬🇧 English</strong>
+      <strong>English</strong>
       <br /><br />
-      Hi, I'm <strong>Telat Turan</strong> — a <strong>Full-Stack Developer</strong> with a background in <strong>Computer Programming</strong>, based in Türkiye.
+      Hey, I'm Telat. I come from a computer programming background and work as a full-stack developer.
       <br /><br />
-      My strongest domain is <strong>Laravel &amp; PHP</strong>, where I design and ship production <strong>SaaS platforms</strong>, APIs, and scalable multi-tenant backends. Across the full stack, I build modern web applications with <strong>React, Next.js, TypeScript, Node.js, Bun.js, Tailwind CSS, and Bootstrap</strong> backed by <strong>PostgreSQL, MySQL, and Docker</strong>.
+      <strong>Laravel</strong> is what I know best and where I feel most at home. Most of my experience is with SaaS products, moving between PHP/Laravel, Node.js, Bun.js, PostgreSQL, MySQL, and Docker on the backend, and React, Next.js, Tailwind CSS, and Bootstrap on the frontend.
       <br /><br />
-      Beyond web apps, I love building developer tools that eliminate everyday friction — currently engineering <strong>Rift</strong>, a Docker-free, ultra-low-RAM local development environment written in <strong>Rust &amp; Tauri v2</strong>.
+      Outside of work, I like building tools to solve things that bug me day to day. Lately I've been spending my spare time on <strong>Rift</strong>, a lightweight Windows dev environment I wrote in Rust and Tauri so I don't have to keep heavy Docker VMs running just for local work. Right now my repos are private, though I plan to open-source Rift once it feels ready.
     </td>
     <td width="50%" valign="top">
-      <strong>🇹🇷 Türkçe</strong>
+      <strong>Türkçe</strong>
       <br /><br />
-      Merhaba, ben <strong>Telat Turan</strong> — <strong>Bilgisayar Programcılığı</strong> kökenli, uçtan uca ürünler geliştiren bir <strong>Full-Stack Developer</strong>'ım.
+      Selam, ben Telat. Bilgisayar programcılığı çıkışlıyım, aktif olarak full-stack geliştirme yapıyorum.
       <br /><br />
-      En güçlü olduğum ekosistem <strong>Laravel ve PHP</strong>; bu alanda canlıda çalışan <strong>SaaS yazılımları</strong>, yüksek performanslı API'ler ve sürdürülebilir backend mimarileri geliştiriyorum. Full-stack tarafta <strong>React, Next.js, TypeScript, Node.js, Bun.js, Tailwind CSS ve Bootstrap</strong> ile modern arayüzler; <strong>PostgreSQL, MySQL ve Docker</strong> ile sağlam veri ve dağıtım altyapıları kuruyorum.
+      En iyi bildiğim ve en rahat çalıştığım yer <strong>Laravel</strong>. Çoğunlukla SaaS yazılımlarında çalıştım; arka tarafta PHP/Laravel, Node.js, Bun.js, PostgreSQL, MySQL ve Docker, ön yüzde ise React, Next.js, Tailwind CSS ve Bootstrap ile uğraşıyorum.
       <br /><br />
-      Web ürünlerinin yanında geliştirici deneyimini hızlandıran yerel araçlar üretmeyi seviyorum — şu an <strong>Rust ve Tauri v2</strong> ile Docker'sız, düşük RAM tüketen yerel geliştirme yöneticisi <strong>Rift</strong>'i geliştiriyorum.
+      Günlük işin dışında kendi canımı sıkan geliştirme dertlerine çözüm yazmak hoşuma gidiyor. Şu sıralar Windows'ta yerel ortam için Docker'ın RAM yükünden kurtulmak adına kendi isteğimle yazdığım <strong>Rift</strong> (Rust + Tauri) üzerine çalışıyorum. Şimdilik herkese açık projem yok ama Rift olgunlaştığında açık kaynak paylaşmayı düşünüyorum.
     </td>
   </tr>
 </table>
 
 <br />
 
-## 🧭 Core Focus · Odak Alanlarım
+## What I Work With · Odak Alanlarım
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
-    <img alt="Core Engineering Pillars — Laravel & SaaS, Modern Web, Rust & Tauri, Data & Infrastructure" src="./assets/bento-dark.svg" width="100%" />
+    <img alt="Laravel & PHP, React & Next.js, Rust & Tauri, PostgreSQL & Docker" src="./assets/bento-dark.svg" width="100%" />
   </picture>
 </div>
 
 <br />
 
-## 🚀 Featured Project · Öne Çıkan Proje — Rift
+## Side Project · Kişisel Projem — Rift
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/rift-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/rift-light.svg" />
-    <img alt="Rift v0.4 — Docker-free, low-RAM local development environment manager" src="./assets/rift-dark.svg" width="100%" />
+    <img alt="Rift v0.4 — Docker-free local dev environment for Windows" src="./assets/rift-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -76,57 +76,57 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>🇬🇧 Why &amp; What It Does</strong>
+      <strong>Why I built it</strong>
       <br /><br />
-      A personal project born from real Laravel &amp; full-stack workflow needs: running heavy Docker VMs just for local development slows down Windows machines. <strong>Rift</strong> replaces that overhead with native, isolated processes and a clean control center.
+      Spinning up Docker Desktop on Windows just to run a few local Laravel or web projects eats gigabytes of RAM for no good reason. I wanted something fast and native like Laravel Herd, shaped around the stacks I actually use, so I started building <strong>Rift</strong> with Rust, Tauri v2, React 19, TypeScript, and SQLite.
       <ul>
-        <li><strong>Rust + Tauri v2 Core:</strong> Async process supervision with Tokio, Windows Job Objects, SQLite state store, live telemetry, and idle auto-stop.</li>
-        <li><strong>Laravel-First Ergonomics:</strong> PHP + OPcache + Xdebug, automatic local HTTPS/WSS via Caddy (<code>*.test</code> / <code>*.localhost</code>), <code>queue:work</code>, <code>schedule:work</code>, Reverb, and Mailpit.</li>
-        <li><strong>Multi-Stack Ready:</strong> PostgreSQL, MySQL, Redis, Meilisearch, multi-version Node.js (20–26), Vite / Bun / Next.js, plus Flutter &amp; Expo build support.</li>
-        <li><strong>Security-First Design:</strong> SHA-256 verified official binaries, strict <code>127.0.0.1</code> loopback binding, atomic <code>.env</code> editing, and CI security audits.</li>
+        <li><strong>Light native core:</strong> Handles processes directly with Tokio and Windows Job Objects, shows live CPU/RAM usage, and auto-stops idle projects.</li>
+        <li><strong>Smooth Laravel workflow:</strong> PHP + OPcache + Xdebug, automatic local HTTPS/WSS via Caddy (<code>*.test</code> and <code>*.localhost</code>), <code>queue:work</code>, <code>schedule:work</code>, Reverb, and Mailpit.</li>
+        <li><strong>Not just PHP:</strong> PostgreSQL, MySQL, Redis, Meilisearch, per-project Node.js versions (20–26), Vite / Bun / Next.js, plus Flutter and Expo build helpers.</li>
+        <li><strong>Careful with security:</strong> Official downloads checked with SHA-256, all services bound strictly to <code>127.0.0.1</code>, an atomic <code>.env</code> editor, and CI checks (<code>cargo test</code>, <code>clippy</code>, <code>cargo audit</code>, <code>npm audit</code>).</li>
       </ul>
-      <em>🔒 Currently in a private repository — planned to be shared as open-source in the future.</em>
+      <em>Currently in a private repo. Planning to open-source it once it's in good shape.</em>
     </td>
     <td width="50%" valign="top">
-      <strong>🇹🇷 Neden &amp; Ne Yapar?</strong>
+      <strong>Neden yazdım?</strong>
       <br /><br />
-      Günlük Laravel ve full-stack geliştirme akışındaki gerçek bir ihtiyaçtan doğan kişisel projem: yalnızca yerel geliştirme için yüksek RAM tüketen Docker VM'leri yerine yerel, hafif ve kontrollü bir masaüstü ortamı sunar.
+      Windows'ta birkaç Laravel ya da web projesi çalıştırmak için Docker Desktop açmak gereksiz yere gigabaytlarca RAM tüketiyor. Kendi kullandığım araçlara uyan, Laravel Herd tarzı hafif bir yerel ortam istediğim için <strong>Rift</strong>'i Rust, Tauri v2, React 19, TypeScript ve SQLite ile sıfırdan yazmaya başladım.
       <ul>
-        <li><strong>Rust + Tauri v2 Çekirdeği:</strong> Tokio tabanlı asenkron süreç yönetimi, Windows Job Objects, SQLite veri deposu, canlı sistem yükü takibi ve boştaki projeleri otomatik durdurma.</li>
-        <li><strong>Laravel Odaklı Deneyim:</strong> PHP + OPcache + Xdebug, Caddy ile otomatik yerel HTTPS/WSS (<code>*.test</code> / <code>*.localhost</code>), <code>queue:work</code>, <code>schedule:work</code>, Reverb ve Mailpit desteği.</li>
-        <li><strong>Çoklu Stack Desteği:</strong> PostgreSQL, MySQL, Redis, Meilisearch, çoklu Node.js (20–26), Vite / Bun / Next.js ve Flutter &amp; Expo derleme araçları.</li>
-        <li><strong>Önce Güvenlik:</strong> SHA-256 doğrulamalı resmi indirmeler, tüm servislerde sıkı <code>127.0.0.1</code> bağlantısı, atomik <code>.env</code> düzenleyici ve CI güvenlik denetimleri.</li>
+        <li><strong>Hafif yerel çekirdek:</strong> Tokio ve Windows Job Objects ile süreçleri doğrudan yönetiyor, CPU/RAM kullanımını canlı gösteriyor ve boştaki projeleri kendi kendine durduruyor.</li>
+        <li><strong>Laravel için pratik:</strong> PHP + OPcache + Xdebug, Caddy ile otomatik yerel HTTPS/WSS (<code>*.test</code> ve <code>*.localhost</code>), <code>queue:work</code>, <code>schedule:work</code>, Reverb ve Mailpit hazır geliyor.</li>
+        <li><strong>Sadece PHP değil:</strong> PostgreSQL, MySQL, Redis, Meilisearch, proje bazlı Node.js sürümleri (20–26), Vite / Bun / Next.js ile Flutter ve Expo derleme desteği var.</li>
+        <li><strong>Güvenliğe özenli:</strong> Resmi indirmelerde SHA-256 doğrulaması, tüm servislerde <code>127.0.0.1</code> kısıtı, atomik <code>.env</code> düzenleyici ve CI tarafında <code>cargo test</code>, <code>clippy</code>, <code>cargo audit</code> ile <code>npm audit</code>.</li>
       </ul>
-      <em>🔒 Şu an özel depoda geliştiriliyor — ileride açık kaynak olarak paylaşılması hedefleniyor.</em>
+      <em>Şu an özel depoda tutuyorum, derleyip toparladığımda açık kaynak paylaşmak istiyorum.</em>
     </td>
   </tr>
 </table>
 
 <br />
 
-## 🏗️ What I Build · Neler Geliştiriyorum?
+## Day to Day · Genelde Nelerle Uğraşıyorum?
 
-| Focus / Alan | 🇬🇧 Engineering Craft | 🇹🇷 Geliştirme Yaklaşımı |
+| Area / Alan | English | Türkçe |
 | :--- | :--- | :--- |
-| **SaaS & Backend** | Production SaaS products in **Laravel & PHP** — clean domain boundaries, queues, schedulers, role/permission flows, and resilient REST APIs. | **Laravel ve PHP** ile canlıda çalışan SaaS yazılımları — temiz alan mimarisi, kuyruk/zamanlayıcı yapıları, yetkilendirme ve güvenilir REST API'ler. |
-| **Modern Web UI** | Fast, maintainable frontends with **React, Next.js, TypeScript, Tailwind CSS, and Bootstrap**, paired with **Node.js & Bun.js** services. | **React, Next.js, TypeScript, Tailwind CSS ve Bootstrap** ile hızlı, bakımı kolay arayüzler; **Node.js ve Bun.js** tabanlı modern servisler. |
-| **Data, Ops & Tooling** | Relational schema & query tuning on **PostgreSQL & MySQL**, reproducible **Docker** environments, and native **Rust / Tauri** developer tools. | **PostgreSQL ve MySQL** veri modelleme ve sorgu optimizasyonu, **Docker** ile tutarlı dağıtım ortamları ve **Rust / Tauri** ile yerel geliştirici araçları. |
+| **SaaS & Backend** | Building SaaS apps with Laravel and PHP, writing APIs, handling queues and scheduled jobs, and keeping business logic clean. | Laravel ve PHP ile SaaS uygulamaları geliştirme, API yazımı, kuyruk ve zamanlayıcı işleri, kullanıcı ve yetki kurguları. |
+| **Web Frontend** | Putting together responsive UIs with React, Next.js, TypeScript, Tailwind CSS, and Bootstrap, plus Node.js or Bun.js services when needed. | React, Next.js, TypeScript, Tailwind CSS ve Bootstrap ile arayüz geliştirme; gerektiğinde Node.js veya Bun.js servisleri. |
+| **Data & Tooling** | Designing and tuning PostgreSQL and MySQL databases, setting up Docker environments, and tinkering with native Rust/Tauri tools like Rift. | PostgreSQL ve MySQL veritabanı işleri, Docker kurulumları ve Rift gibi günlük işi kolaylaştıran Rust/Tauri araçları. |
 
 <br />
 
-## 🛠️ Tech Stack · Teknoloji Yığınım
+## Tech Stack · Kullandığım Teknolojiler
 
 <div align="center">
 
-**Primary & Backend · Ana Uzmanlık & Backend**
+**Backend & Core · Backend & Ana Stack**
 
-![Laravel](https://img.shields.io/badge/Laravel_%E2%98%85_Primary-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel_%E2%98%85_Main-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun.js-14151A?style=for-the-badge&logo=bun&logoColor=FBF0DF)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white)
 
-**Frontend & UI · Arayüz & Modern Web**
+**Frontend & UI · Ön Yüz**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -136,7 +136,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**Databases, Desktop & DevOps · Veritabanı, Masaüstü & Altyapı**
+**Databases, Desktop & Ops · Veritabanı & Araçlar**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -152,7 +152,7 @@
 
 <br />
 
-## 📬 Get in Touch · İletişim
+## Say Hi · İletişim
 
 <div align="center">
 
@@ -167,7 +167,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Let's build fast, reliable products together — Birlikte hızlı, güvenilir ve ölçeklenebilir ürünler geliştirelim." src="./assets/footer-dark.svg" width="100%" />
+  <img alt="Feel free to reach out" src="./assets/footer-dark.svg" width="100%" />
 </picture>
 
 </div>

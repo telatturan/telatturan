@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Telat Turan — Full-Stack Developer, Laravel Uzmanı, Rust & Modern Web Geliştiricisi" src="./assets/hero-dark.svg" width="100%" />
+  <img alt="Telat Turan — Full-Stack Developer" src="./assets/hero-dark.svg" width="100%" />
 </picture>
 
 <br /><br />
@@ -16,72 +16,72 @@
 
 <br />
 
-<sub>🇹🇷 <b>Türkçe Sürüm</b> &nbsp;·&nbsp; 🌐 <a href="https://github.com/telatturan"><b>Çift Dilli Ana Profil (EN / TR)</b></a></sub>
+<sub><b>Türkçe</b> &nbsp;·&nbsp; <a href="https://github.com/telatturan">Çift dilli ana profile dön (EN / TR)</a></sub>
 
 </div>
 
 <br />
 
-## 👋 Hakkımda
+## Hakkımda
 
-Merhaba, ben **Telat Turan** — **Bilgisayar Programcılığı** temelli, uçtan uca ürünler geliştiren bir **Full-Stack Developer**'ım.
+Selam, ben Telat. Bilgisayar programcılığı çıkışlıyım, aktif olarak full-stack geliştirme yapıyorum.
 
-En güçlü olduğum ekosistem **Laravel ve PHP**. Bu alanda canlıda çalışan **SaaS yazılımları**, temiz mimarili backend sistemleri ve ölçeklenebilir REST API'ler geliştiriyorum. Full-stack tarafında **React, Next.js, TypeScript, Node.js, Bun.js, Tailwind CSS ve Bootstrap** ile modern kullanıcı deneyimleri tasarlıyor; **PostgreSQL, MySQL ve Docker** ile güvenilir veri ve dağıtım altyapıları kuruyorum.
+En iyi bildiğim ve en rahat çalıştığım yer **Laravel**. Çoğunlukla SaaS yazılımlarında çalıştım; arka tarafta PHP/Laravel, Node.js, Bun.js, PostgreSQL, MySQL ve Docker, ön yüzde ise React, Next.js, Tailwind CSS ve Bootstrap ile uğraşıyorum.
 
-Web uygulamalarının yanında günlük geliştirme akışını hızlandıran yerel araçlar üretmekten keyif alıyorum. Şu an **Rust ve Tauri v2** kullanarak Windows için Docker'sız, düşük RAM tüketen yerel geliştirme ortamı yöneticisi **Rift** üzerinde çalışıyorum.
+Günlük işin dışında kendi canımı sıkan geliştirme dertlerine çözüm yazmak hoşuma gidiyor. Şu sıralar Windows'ta yerel ortam için Docker'ın RAM yükünden kurtulmak adına kendi isteğimle yazdığım **Rift** (Rust + Tauri) üzerine çalışıyorum. Şimdilik herkese açık projem yok ama Rift olgunlaştığında açık kaynak paylaşmayı düşünüyorum.
 
 <br />
 
-## 🧭 Odak Alanlarım
+## Odak Alanlarım
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
-    <img alt="Odak Alanlarım — Laravel & SaaS, Modern Web, Rust & Tauri, Veri & Altyapı" src="./assets/bento-dark.svg" width="100%" />
+    <img alt="Laravel & PHP, React & Next.js, Rust & Tauri, PostgreSQL & Docker" src="./assets/bento-dark.svg" width="100%" />
   </picture>
 </div>
 
 <br />
 
-## 🚀 Öne Çıkan Proje — Rift
+## Kişisel Projem — Rift
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/rift-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/rift-light.svg" />
-    <img alt="Rift v0.4 — Docker'sız, düşük RAM tüketen yerel geliştirme ortamı yöneticisi" src="./assets/rift-dark.svg" width="100%" />
+    <img alt="Rift v0.4 — Docker'sız yerel geliştirme yöneticisi" src="./assets/rift-dark.svg" width="100%" />
   </picture>
 </div>
 
 <br />
 
-Kendi günlük Laravel ve full-stack geliştirme ihtiyaçlarımdan yola çıkarak geliştirdiğim **Rift**, yalnızca yerel geliştirme için yüksek bellek tüketen Docker sanal makineleri yerine doğrudan yerel süreçlerle çalışan, hızlı ve güvenli bir masaüstü kontrol merkezidir:
+Windows'ta birkaç Laravel ya da web projesi çalıştırmak için Docker Desktop açmak gereksiz yere gigabaytlarca RAM tüketiyor. Kendi kullandığım araçlara uyan, Laravel Herd tarzı hafif bir yerel ortam istediğim için **Rift**'i Rust, Tauri v2, React 19, TypeScript ve SQLite ile sıfırdan yazmaya başladım.
 
-- **Rust + Tauri v2 Çekirdeği:** Tokio tabanlı asenkron süreç yönetimi, Windows Job Objects izolasyonu, SQLite yapılandırma deposu, canlı CPU/RAM izleme ve kullanılmayan projeleri otomatik durdurma.
-- **Laravel Odaklı Geliştirici Deneyimi:** PHP + OPcache + Xdebug yönetimi, Caddy üzerinden otomatik yerel HTTPS/WSS (`*.test` / `*.localhost`), `queue:work`, `schedule:work`, Laravel Reverb ve Mailpit entegrasyonu.
-- **Çoklu Stack Desteği:** PostgreSQL, MySQL, Redis, Meilisearch, proje bazlı çoklu Node.js sürümleri (20–26), Vite / Bun / Next.js proxy desteği ile Flutter ve Expo/React Native derleme araçları.
-- **Önce Güvenlik Yaklaşımı:** SHA-256 doğrulamalı resmi ikili indirmeleri, tüm servislerde sıkı `127.0.0.1` bağlantısı, atomik `.env` düzenleyici ve GitHub Actions CI üzerinde otomatik `cargo test`, `clippy`, `cargo audit` ve `npm audit` denetimleri.
+- **Hafif yerel çekirdek:** Tokio ve Windows Job Objects ile süreçleri doğrudan yönetiyor, CPU/RAM kullanımını canlı gösteriyor ve boştaki projeleri kendi kendine durduruyor.
+- **Laravel için pratik:** PHP + OPcache + Xdebug, Caddy ile otomatik yerel HTTPS/WSS (`*.test` ve `*.localhost`), `queue:work`, `schedule:work`, Reverb ve Mailpit hazır geliyor.
+- **Sadece PHP değil:** PostgreSQL, MySQL, Redis, Meilisearch, proje bazlı Node.js sürümleri (20–26), Vite / Bun / Next.js ile Flutter ve Expo derleme desteği var.
+- **Güvenliğe özenli:** Resmi indirmelerde SHA-256 doğrulaması, tüm servislerde `127.0.0.1` kısıtı, atomik `.env` düzenleyici ve CI tarafında `cargo test`, `clippy`, `cargo audit` ile `npm audit`.
 
-> 🔒 *Rift şu an özel (private) depoda geliştiriliyor — olgunlaştığında açık kaynak olarak toplulukla paylaşılması hedefleniyor.*
+> *Şu an özel depoda tutuyorum, derleyip toparladığımda açık kaynak paylaşmak istiyorum.*
 
 <br />
 
-## 🏗️ Neler Geliştiriyorum?
+## Genelde Nelerle Uğraşıyorum?
 
-| Alan | Yaklaşımım & Deneyimim |
+| Alan | Neler yapıyorum? |
 | :--- | :--- |
-| **SaaS & Backend Mimarisi** | **Laravel ve PHP** ile canlıda çalışan SaaS yazılımları, çok kiracılı (multi-tenant) yapılar, kuyruk/zamanlayıcı sistemleri, rol-yetki yönetimi ve yüksek performanslı REST API'ler. |
-| **Modern Web Arayüzleri** | **React, Next.js, TypeScript, Tailwind CSS ve Bootstrap** ile hızlı, duyarlı ve sürdürülebilir arayüzler; **Node.js ve Bun.js** ile hafif servis katmanları. |
-| **Veri, DevOps & Geliştirici Araçları** | **PostgreSQL ve MySQL** veritabanı tasarımı ve sorgu optimizasyonu, **Docker** ile tutarlı geliştirme/dağıtım ortamları, **Rust ve Tauri** ile yerli masaüstü araçları. |
+| **SaaS & Backend** | Laravel ve PHP ile SaaS uygulamaları geliştirme, API yazımı, kuyruk ve zamanlayıcı işleri, kullanıcı ve yetki kurguları. |
+| **Web Ön Yüz** | React, Next.js, TypeScript, Tailwind CSS ve Bootstrap ile arayüz geliştirme; gerektiğinde Node.js veya Bun.js servisleri. |
+| **Veri & Araçlar** | PostgreSQL ve MySQL veritabanı işleri, Docker kurulumları ve Rift gibi günlük işi kolaylaştıran Rust/Tauri araçları. |
 
 <br />
 
-## 🛠️ Teknoloji Yığınım
+## Kullandığım Teknolojiler
 
 <div align="center">
 
-**Ana Uzmanlık & Backend**
+**Backend & Ana Stack**
 
 ![Laravel](https://img.shields.io/badge/Laravel_%E2%98%85_Ana_Stack-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -89,7 +89,7 @@ Kendi günlük Laravel ve full-stack geliştirme ihtiyaçlarımdan yola çıkara
 ![Bun](https://img.shields.io/badge/Bun.js-14151A?style=for-the-badge&logo=bun&logoColor=FBF0DF)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white)
 
-**Frontend & Arayüz**
+**Ön Yüz**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -99,7 +99,7 @@ Kendi günlük Laravel ve full-stack geliştirme ihtiyaçlarımdan yola çıkara
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**Veritabanı, Masaüstü & Altyapı**
+**Veritabanı & Araçlar**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -115,7 +115,7 @@ Kendi günlük Laravel ve full-stack geliştirme ihtiyaçlarımdan yola çıkara
 
 <br />
 
-## 📬 İletişim
+## İletişim
 
 <div align="center">
 
@@ -130,7 +130,7 @@ Kendi günlük Laravel ve full-stack geliştirme ihtiyaçlarımdan yola çıkara
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Birlikte hızlı, güvenilir ve ölçeklenebilir ürünler geliştirelim." src="./assets/footer-dark.svg" width="100%" />
+  <img alt="Bir fikrin ya da sorun varsa yazabilirsin" src="./assets/footer-dark.svg" width="100%" />
 </picture>
 
 </div>
