@@ -1,18 +1,18 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Telat Turan — Full-Stack Developer" src="./assets/hero-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg" />
+  <img alt="Telat Turan — Full-Stack Developer" src="./assets/profile-hero-dark.svg" width="100%" />
 </picture>
 
 <br /><br />
 
-<a href="https://www.linkedin.com/in/telatturan/" target="_blank"><img src="./assets/contact-linkedin.svg" alt="LinkedIn: in/telatturan" height="36" /></a>
+<a href="https://www.linkedin.com/in/telatturan/" target="_blank"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: in/telatturan" height="36" /></a>
 &nbsp;
-<a href="mailto:telatturan@outlook.com.tr"><img src="./assets/contact-email.svg" alt="E-posta: telatturan@outlook.com.tr" height="36" /></a>
+<a href="mailto:telatturan@outlook.com.tr"><img src="./assets/btn-email.svg" alt="E-posta: telatturan@outlook.com.tr" height="36" /></a>
 &nbsp;
-<a href="https://instagram.com/tetucs" target="_blank"><img src="./assets/contact-instagram.svg" alt="Instagram: @tetucs" height="36" /></a>
+<a href="https://instagram.com/tetucs" target="_blank"><img src="./assets/btn-instagram.svg" alt="Instagram: @tetucs" height="36" /></a>
 
 <br />
 
@@ -36,34 +36,34 @@ Günlük işin dışında kendi canımı sıkan geliştirme dertlerine çözüm 
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
-    <img alt="Laravel & PHP, React & Next.js, Rust & Tauri, PostgreSQL & Docker" src="./assets/bento-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-focus-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-focus-light.svg" />
+    <img alt="Laravel & PHP, React & Next.js, Rust & Tauri, PostgreSQL & Docker" src="./assets/profile-focus-dark.svg" width="100%" />
   </picture>
 </div>
 
 <br />
 
-## Kişisel Projem — Rift
+## <img src="./assets/rift-icon.png" alt="Rift" width="28" align="absmiddle" /> &nbsp;Kişisel Projem — Rift
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/rift-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/rift-light.svg" />
-    <img alt="Rift v0.4 — Docker'sız yerel geliştirme yöneticisi" src="./assets/rift-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-rift-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-rift-light.svg" />
+    <img alt="Rift v0.4.0 — Docker'sız yerel geliştirme yöneticisi" src="./assets/profile-rift-dark.svg" width="100%" />
   </picture>
 </div>
 
 <br />
 
-Windows'ta birkaç Laravel ya da web projesi çalıştırmak için Docker Desktop açmak gereksiz yere gigabaytlarca RAM tüketiyor. Kendi kullandığım araçlara uyan, Laravel Herd tarzı hafif bir yerel ortam istediğim için **Rift**'i Rust, Tauri v2, React 19, TypeScript ve SQLite ile sıfırdan yazmaya başladım.
+Windows'ta birkaç Laravel ya da web projesi çalıştırmak için Docker Desktop açmak gereksiz yere gigabaytlarca RAM tüketiyor. Kendi kullandığım tüm araçlara uyan, Laravel Herd tarzı hafif bir yerel ortam istediğim için **Rift**'i Rust, Tauri v2, React 19, TypeScript, Tailwind v4 ve SQLite ile sıfırdan yazdım.
 
-- **Hafif yerel çekirdek:** Tokio ve Windows Job Objects ile süreçleri doğrudan yönetiyor, CPU/RAM kullanımını canlı gösteriyor ve boştaki projeleri kendi kendine durduruyor.
-- **Laravel için pratik:** PHP + OPcache + Xdebug, Caddy ile otomatik yerel HTTPS/WSS (`*.test` ve `*.localhost`), `queue:work`, `schedule:work`, Reverb ve Mailpit hazır geliyor.
-- **Sadece PHP değil:** PostgreSQL, MySQL, Redis, Meilisearch, proje bazlı Node.js sürümleri (20–26), Vite / Bun / Next.js ile Flutter ve Expo derleme desteği var.
-- **Güvenliğe özenli:** Resmi indirmelerde SHA-256 doğrulaması, tüm servislerde `127.0.0.1` kısıtı, atomik `.env` düzenleyici ve CI tarafında `cargo test`, `clippy`, `cargo audit` ile `npm audit`.
+- **Az RAM harcayan yerel çekirdek:** Servisleri Tokio ve Windows Job Objects ile doğrudan yönetiyor, CPU/RAM/ağ kullanımını canlı gösteriyor, boştaki projeleri kendi durduruyor ve Vite bellek optimizasyonuyla (`vendor/` izlemeyi keserek 612 MB'tan 114 MB'a) ciddi tasarruf sağlıyor.
+- **Laravel için pratik akış:** PHP + OPcache + proje bazlı Xdebug, Caddy ile otomatik yerel HTTPS/WSS (UAC gerektirmeyen `*.localhost` veya `*.test`), `queue:work` ve `schedule:work` yönetimi, Reverb, Mailpit ve uygulama içi atomik `.env` düzenleyici hazır geliyor.
+- **8 proje türü ve dahili servisler:** Sürükle-bırak proje ekleme ve monorepo algılama ile Laravel, PHP, Next.js, React (Vite), çoklu Node.js (20–26), Bun yanında Flutter (APK/AAB) ve Expo / React Native (Gradle APK) derleme desteği; MySQL (3306 port çakışma algılamalı), PostgreSQL, SQLite, Redis ve Meilisearch tek ekranda.
+- **Güvenlik ve arayüz detayı:** Resmi indirmelerde SHA-256 doğrulaması, tüm servislerde `127.0.0.1` kısıtı, 5 dahili tema, yerel çevrimdışı fontlar ve sıkı CSP; CI tarafında `cargo test`, `clippy`, `cargo audit` ve `npm audit`.
 
-> *Şu an özel depoda tutuyorum, derleyip toparladığımda açık kaynak paylaşmak istiyorum.*
+> *Şu an özel depoda tutuyorum (v0.4.0), derleyip toparladığımda açık kaynak paylaşmak istiyorum.*
 
 <br />
 
@@ -119,18 +119,18 @@ Windows'ta birkaç Laravel ya da web projesi çalıştırmak için Docker Deskto
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/telatturan/" target="_blank"><img src="./assets/contact-linkedin.svg" alt="LinkedIn: in/telatturan" height="36" /></a>
+<a href="https://www.linkedin.com/in/telatturan/" target="_blank"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: in/telatturan" height="36" /></a>
 &nbsp;
-<a href="mailto:telatturan@outlook.com.tr"><img src="./assets/contact-email.svg" alt="E-posta: telatturan@outlook.com.tr" height="36" /></a>
+<a href="mailto:telatturan@outlook.com.tr"><img src="./assets/btn-email.svg" alt="E-posta: telatturan@outlook.com.tr" height="36" /></a>
 &nbsp;
-<a href="https://instagram.com/tetucs" target="_blank"><img src="./assets/contact-instagram.svg" alt="Instagram: @tetucs" height="36" /></a>
+<a href="https://instagram.com/tetucs" target="_blank"><img src="./assets/btn-instagram.svg" alt="Instagram: @tetucs" height="36" /></a>
 
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Bir fikrin ya da sorun varsa yazabilirsin" src="./assets/footer-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-footer-light.svg" />
+  <img alt="Bir fikrin ya da sorun varsa yazabilirsin" src="./assets/profile-footer-dark.svg" width="100%" />
 </picture>
 
 </div>

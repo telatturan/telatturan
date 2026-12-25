@@ -1,18 +1,18 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Telat Turan — Full-Stack Developer" src="./assets/hero-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg" />
+  <img alt="Telat Turan — Full-Stack Developer" src="./assets/profile-hero-dark.svg" width="100%" />
 </picture>
 
 <br /><br />
 
-<a href="https://www.linkedin.com/in/telatturan/" target="_blank"><img src="./assets/contact-linkedin.svg" alt="LinkedIn: in/telatturan" height="36" /></a>
+<a href="https://www.linkedin.com/in/telatturan/" target="_blank"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: in/telatturan" height="36" /></a>
 &nbsp;
-<a href="mailto:telatturan@outlook.com.tr"><img src="./assets/contact-email.svg" alt="Email: telatturan@outlook.com.tr" height="36" /></a>
+<a href="mailto:telatturan@outlook.com.tr"><img src="./assets/btn-email.svg" alt="Email: telatturan@outlook.com.tr" height="36" /></a>
 &nbsp;
-<a href="https://instagram.com/tetucs" target="_blank"><img src="./assets/contact-instagram.svg" alt="Instagram: @tetucs" height="36" /></a>
+<a href="https://instagram.com/tetucs" target="_blank"><img src="./assets/btn-instagram.svg" alt="Instagram: @tetucs" height="36" /></a>
 
 <br />
 
@@ -33,7 +33,7 @@
       <br /><br />
       <strong>Laravel</strong> is what I know best and where I feel most at home. Most of my experience is with SaaS products, moving between PHP/Laravel, Node.js, Bun.js, PostgreSQL, MySQL, and Docker on the backend, and React, Next.js, Tailwind CSS, and Bootstrap on the frontend.
       <br /><br />
-      Outside of work, I like building tools to solve things that bug me day to day. Lately I've been spending my spare time on <strong>Rift</strong>, a lightweight Windows dev environment I wrote in Rust and Tauri so I don't have to keep heavy Docker VMs running just for local work. Right now my repos are private, though I plan to open-source Rift once it feels ready.
+      Outside of work, I like building tools to solve things that bug me day to day. Lately I've been putting my spare time into <strong>Rift</strong>, a lightweight Windows dev environment I wrote in Rust and Tauri so I don't have to keep heavy Docker VMs running just for local work. Right now my repos are private, though I plan to open-source Rift once it feels ready.
     </td>
     <td width="50%" valign="top">
       <strong>Türkçe</strong>
@@ -53,21 +53,21 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
-    <img alt="Laravel & PHP, React & Next.js, Rust & Tauri, PostgreSQL & Docker" src="./assets/bento-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-focus-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-focus-light.svg" />
+    <img alt="Laravel & PHP, React & Next.js, Rust & Tauri, PostgreSQL & Docker" src="./assets/profile-focus-dark.svg" width="100%" />
   </picture>
 </div>
 
 <br />
 
-## Side Project · Kişisel Projem — Rift
+## <img src="./assets/rift-icon.png" alt="Rift" width="28" align="absmiddle" /> &nbsp;Side Project · Kişisel Projem — Rift
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/rift-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/rift-light.svg" />
-    <img alt="Rift v0.4 — Docker-free local dev environment for Windows" src="./assets/rift-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-rift-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-rift-light.svg" />
+    <img alt="Rift v0.4.0 — Docker-free local dev environment for Windows" src="./assets/profile-rift-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -78,26 +78,26 @@
     <td width="50%" valign="top">
       <strong>Why I built it</strong>
       <br /><br />
-      Spinning up Docker Desktop on Windows just to run a few local Laravel or web projects eats gigabytes of RAM for no good reason. I wanted something fast and native like Laravel Herd, shaped around the stacks I actually use, so I started building <strong>Rift</strong> with Rust, Tauri v2, React 19, TypeScript, and SQLite.
+      Spinning up Docker Desktop on Windows just to run a few local Laravel or web projects eats gigabytes of RAM for no good reason. I wanted something fast and native like Laravel Herd, shaped around all the stacks I actually use, so I built <strong>Rift</strong> from scratch with Rust, Tauri v2, React 19, TypeScript, Tailwind v4, and SQLite.
       <ul>
-        <li><strong>Light native core:</strong> Handles processes directly with Tokio and Windows Job Objects, shows live CPU/RAM usage, and auto-stops idle projects.</li>
-        <li><strong>Smooth Laravel workflow:</strong> PHP + OPcache + Xdebug, automatic local HTTPS/WSS via Caddy (<code>*.test</code> and <code>*.localhost</code>), <code>queue:work</code>, <code>schedule:work</code>, Reverb, and Mailpit.</li>
-        <li><strong>Not just PHP:</strong> PostgreSQL, MySQL, Redis, Meilisearch, per-project Node.js versions (20–26), Vite / Bun / Next.js, plus Flutter and Expo build helpers.</li>
-        <li><strong>Careful with security:</strong> Official downloads checked with SHA-256, all services bound strictly to <code>127.0.0.1</code>, an atomic <code>.env</code> editor, and CI checks (<code>cargo test</code>, <code>clippy</code>, <code>cargo audit</code>, <code>npm audit</code>).</li>
+        <li><strong>Low-RAM native core:</strong> Runs services directly with Tokio and Windows Job Objects, tracks CPU/RAM/network live, auto-stops idle projects, and tunes Vite to cut memory usage (e.g. excluding <code>vendor/</code> dropped Vite from 612 MB to 114 MB).</li>
+        <li><strong>Built for Laravel daily work:</strong> PHP + OPcache + per-project Xdebug, automatic local HTTPS/WSS via Caddy (<code>*.localhost</code> with zero UAC or <code>*.test</code>), <code>queue:work</code> &amp; <code>schedule:work</code> controls, Reverb, Mailpit, and an inline atomic <code>.env</code> editor.</li>
+        <li><strong>8 project kinds &amp; managed services:</strong> Drag-and-drop onboarding with monorepo subfolder scanning for Laravel, PHP, Next.js, React (Vite), Node.js (versions 20–26), Bun, plus Flutter (APK/AAB) and Expo / React Native (Gradle APK) builds, alongside MySQL (with port-3306 conflict detection), PostgreSQL, SQLite, Redis, and Meilisearch.</li>
+        <li><strong>Security &amp; offline polish:</strong> SHA-256 verified official binaries, everything bound strictly to <code>127.0.0.1</code>, 5 built-in themes with locally bundled fonts and strict CSP, plus CI checks (<code>cargo test</code>, strict <code>clippy</code>, <code>cargo audit</code>, <code>npm audit</code>).</li>
       </ul>
-      <em>Currently in a private repo. Planning to open-source it once it's in good shape.</em>
+      <em>Currently in a private repo (v0.4.0). Planning to open-source it once it's in good shape.</em>
     </td>
     <td width="50%" valign="top">
       <strong>Neden yazdım?</strong>
       <br /><br />
-      Windows'ta birkaç Laravel ya da web projesi çalıştırmak için Docker Desktop açmak gereksiz yere gigabaytlarca RAM tüketiyor. Kendi kullandığım araçlara uyan, Laravel Herd tarzı hafif bir yerel ortam istediğim için <strong>Rift</strong>'i Rust, Tauri v2, React 19, TypeScript ve SQLite ile sıfırdan yazmaya başladım.
+      Windows'ta birkaç Laravel ya da web projesi çalıştırmak için Docker Desktop açmak gereksiz yere gigabaytlarca RAM tüketiyor. Kendi kullandığım tüm araçlara uyan, Laravel Herd tarzı hafif bir yerel ortam istediğim için <strong>Rift</strong>'i Rust, Tauri v2, React 19, TypeScript, Tailwind v4 ve SQLite ile sıfırdan yazdım.
       <ul>
-        <li><strong>Hafif yerel çekirdek:</strong> Tokio ve Windows Job Objects ile süreçleri doğrudan yönetiyor, CPU/RAM kullanımını canlı gösteriyor ve boştaki projeleri kendi kendine durduruyor.</li>
-        <li><strong>Laravel için pratik:</strong> PHP + OPcache + Xdebug, Caddy ile otomatik yerel HTTPS/WSS (<code>*.test</code> ve <code>*.localhost</code>), <code>queue:work</code>, <code>schedule:work</code>, Reverb ve Mailpit hazır geliyor.</li>
-        <li><strong>Sadece PHP değil:</strong> PostgreSQL, MySQL, Redis, Meilisearch, proje bazlı Node.js sürümleri (20–26), Vite / Bun / Next.js ile Flutter ve Expo derleme desteği var.</li>
-        <li><strong>Güvenliğe özenli:</strong> Resmi indirmelerde SHA-256 doğrulaması, tüm servislerde <code>127.0.0.1</code> kısıtı, atomik <code>.env</code> düzenleyici ve CI tarafında <code>cargo test</code>, <code>clippy</code>, <code>cargo audit</code> ile <code>npm audit</code>.</li>
+        <li><strong>Az RAM harcayan yerel çekirdek:</strong> Servisleri Tokio ve Windows Job Objects ile doğrudan yönetiyor, CPU/RAM/ağ kullanımını canlı gösteriyor, boştaki projeleri kendi durduruyor ve Vite bellek optimizasyonuyla (<code>vendor/</code> izlemeyi keserek 612 MB'tan 114 MB'a) ciddi tasarruf sağlıyor.</li>
+        <li><strong>Laravel için pratik akış:</strong> PHP + OPcache + proje bazlı Xdebug, Caddy ile otomatik yerel HTTPS/WSS (UAC gerektirmeyen <code>*.localhost</code> veya <code>*.test</code>), <code>queue:work</code> ve <code>schedule:work</code> yönetimi, Reverb, Mailpit ve uygulama içi atomik <code>.env</code> düzenleyici hazır geliyor.</li>
+        <li><strong>8 proje türü ve dahili servisler:</strong> Sürükle-bırak proje ekleme ve monorepo algılama ile Laravel, PHP, Next.js, React (Vite), çoklu Node.js (20–26), Bun yanında Flutter (APK/AAB) ve Expo / React Native (Gradle APK) derleme desteği; MySQL (3306 port çakışma algılamalı), PostgreSQL, SQLite, Redis ve Meilisearch tek ekranda.</li>
+        <li><strong>Güvenlik ve arayüz detayı:</strong> Resmi indirmelerde SHA-256 doğrulaması, tüm servislerde <code>127.0.0.1</code> kısıtı, 5 dahili tema, yerel çevrimdışı fontlar ve sıkı CSP; CI tarafında <code>cargo test</code>, <code>clippy</code>, <code>cargo audit</code> ve <code>npm audit</code>.</li>
       </ul>
-      <em>Şu an özel depoda tutuyorum, derleyip toparladığımda açık kaynak paylaşmak istiyorum.</em>
+      <em>Şu an özel depoda tutuyorum (v0.4.0), derleyip toparladığımda açık kaynak paylaşmak istiyorum.</em>
     </td>
   </tr>
 </table>
@@ -156,18 +156,18 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/telatturan/" target="_blank"><img src="./assets/contact-linkedin.svg" alt="LinkedIn: in/telatturan" height="36" /></a>
+<a href="https://www.linkedin.com/in/telatturan/" target="_blank"><img src="./assets/btn-linkedin.svg" alt="LinkedIn: in/telatturan" height="36" /></a>
 &nbsp;
-<a href="mailto:telatturan@outlook.com.tr"><img src="./assets/contact-email.svg" alt="Email: telatturan@outlook.com.tr" height="36" /></a>
+<a href="mailto:telatturan@outlook.com.tr"><img src="./assets/btn-email.svg" alt="Email: telatturan@outlook.com.tr" height="36" /></a>
 &nbsp;
-<a href="https://instagram.com/tetucs" target="_blank"><img src="./assets/contact-instagram.svg" alt="Instagram: @tetucs" height="36" /></a>
+<a href="https://instagram.com/tetucs" target="_blank"><img src="./assets/btn-instagram.svg" alt="Instagram: @tetucs" height="36" /></a>
 
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Feel free to reach out" src="./assets/footer-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-footer-light.svg" />
+  <img alt="Feel free to reach out" src="./assets/profile-footer-dark.svg" width="100%" />
 </picture>
 
 </div>
