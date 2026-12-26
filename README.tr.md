@@ -48,9 +48,9 @@ Günlük işin dışında kendi canımı sıkan geliştirme dertlerine çözüm 
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-rift-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-rift-light.svg" />
-    <img alt="Rift v0.4.0 — Docker'sız yerel geliştirme yöneticisi" src="./assets/profile-rift-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-rift-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-rift-v2-light.svg" />
+    <img alt="Rift v0.4.0 — Docker'sız yerel geliştirme yöneticisi" src="./assets/profile-rift-v2-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -60,8 +60,8 @@ Windows'ta birkaç Laravel ya da web projesi çalıştırmak için Docker Deskto
 
 - **Az RAM harcayan yerel çekirdek:** Servisleri Tokio ve Windows Job Objects ile doğrudan yönetiyor, CPU/RAM/ağ kullanımını canlı gösteriyor, boştaki projeleri kendi durduruyor ve Vite bellek optimizasyonuyla (`vendor/` izlemeyi keserek 612 MB'tan 114 MB'a) ciddi tasarruf sağlıyor.
 - **Laravel için pratik akış:** PHP + OPcache + proje bazlı Xdebug, Caddy ile otomatik yerel HTTPS/WSS (UAC gerektirmeyen `*.localhost` veya `*.test`), `queue:work` ve `schedule:work` yönetimi, Reverb, Mailpit ve uygulama içi atomik `.env` düzenleyici hazır geliyor.
-- **8 proje türü ve dahili servisler:** Sürükle-bırak proje ekleme ve monorepo algılama ile Laravel, PHP, Next.js, React (Vite), çoklu Node.js (20–26), Bun yanında Flutter (APK/AAB) ve Expo / React Native (Gradle APK) derleme desteği; MySQL (3306 port çakışma algılamalı), PostgreSQL, SQLite, Redis ve Meilisearch tek ekranda.
-- **Güvenlik ve arayüz detayı:** Resmi indirmelerde SHA-256 doğrulaması, tüm servislerde `127.0.0.1` kısıtı, 5 dahili tema, yerel çevrimdışı fontlar ve sıkı CSP; CI tarafında `cargo test`, `clippy`, `cargo audit` ve `npm audit`.
+- **Web, mobil ve Android cihaz yönetimi:** 8 proje türü (Laravel, PHP, Next.js, React, çoklu Node.js 20–26, Bun, Flutter, Expo) ile MySQL (3306 port çakışma algılamalı), PostgreSQL, SQLite, Redis ve Meilisearch tek ekranda; ayrıca kablosuz ADB eşleştirme, tek tıkla release/debug APK kurulumu ve `scrcpy` ile canlı ekran yansıtma / MP4 kayıt desteği var.
+- **Güvenlik ve arayüz detayı:** Resmi indirmelerde SHA-256 doğrulaması, tüm servislerde `127.0.0.1` kısıtı, sıkı ADB girdi doğrulaması, 5 dahili tema, yerel çevrimdışı fontlar ve sıkı CSP; CI tarafında `cargo test`, `clippy`, `cargo audit` ve `npm audit`.
 
 > *Şu an özel depoda tutuyorum (v0.4.0), derleyip toparladığımda açık kaynak paylaşmak istiyorum.*
 

@@ -65,9 +65,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-rift-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-rift-light.svg" />
-    <img alt="Rift v0.4.0 — Docker-free local dev environment for Windows" src="./assets/profile-rift-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-rift-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-rift-v2-light.svg" />
+    <img alt="Rift v0.4.0 — Docker-free local dev environment for Windows" src="./assets/profile-rift-v2-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -82,8 +82,8 @@
       <ul>
         <li><strong>Low-RAM native core:</strong> Runs services directly with Tokio and Windows Job Objects, tracks CPU/RAM/network live, auto-stops idle projects, and tunes Vite to cut memory usage (e.g. excluding <code>vendor/</code> dropped Vite from 612 MB to 114 MB).</li>
         <li><strong>Built for Laravel daily work:</strong> PHP + OPcache + per-project Xdebug, automatic local HTTPS/WSS via Caddy (<code>*.localhost</code> with zero UAC or <code>*.test</code>), <code>queue:work</code> &amp; <code>schedule:work</code> controls, Reverb, Mailpit, and an inline atomic <code>.env</code> editor.</li>
-        <li><strong>8 project kinds &amp; managed services:</strong> Drag-and-drop onboarding with monorepo subfolder scanning for Laravel, PHP, Next.js, React (Vite), Node.js (versions 20–26), Bun, plus Flutter (APK/AAB) and Expo / React Native (Gradle APK) builds, alongside MySQL (with port-3306 conflict detection), PostgreSQL, SQLite, Redis, and Meilisearch.</li>
-        <li><strong>Security &amp; offline polish:</strong> SHA-256 verified official binaries, everything bound strictly to <code>127.0.0.1</code>, 5 built-in themes with locally bundled fonts and strict CSP, plus CI checks (<code>cargo test</code>, strict <code>clippy</code>, <code>cargo audit</code>, <code>npm audit</code>).</li>
+        <li><strong>Web, mobile &amp; Android devices:</strong> Drag-and-drop onboarding for 8 project kinds (Laravel, PHP, Next.js, React, Node.js 20–26, Bun, Flutter, Expo) alongside MySQL (with port-3306 conflict detection), PostgreSQL, SQLite, Redis, and Meilisearch — plus wireless ADB pairing, 1-click APK deploy (release/debug), and <code>scrcpy</code> screen mirroring &amp; MP4 recording.</li>
+        <li><strong>Security &amp; offline polish:</strong> SHA-256 verified official binaries, everything bound strictly to <code>127.0.0.1</code>, strict ADB input validation, 5 built-in themes with locally bundled fonts and strict CSP, plus CI checks (<code>cargo test</code>, strict <code>clippy</code>, <code>cargo audit</code>, <code>npm audit</code>).</li>
       </ul>
       <em>Currently in a private repo (v0.4.0). Planning to open-source it once it's in good shape.</em>
     </td>
@@ -94,8 +94,8 @@
       <ul>
         <li><strong>Az RAM harcayan yerel çekirdek:</strong> Servisleri Tokio ve Windows Job Objects ile doğrudan yönetiyor, CPU/RAM/ağ kullanımını canlı gösteriyor, boştaki projeleri kendi durduruyor ve Vite bellek optimizasyonuyla (<code>vendor/</code> izlemeyi keserek 612 MB'tan 114 MB'a) ciddi tasarruf sağlıyor.</li>
         <li><strong>Laravel için pratik akış:</strong> PHP + OPcache + proje bazlı Xdebug, Caddy ile otomatik yerel HTTPS/WSS (UAC gerektirmeyen <code>*.localhost</code> veya <code>*.test</code>), <code>queue:work</code> ve <code>schedule:work</code> yönetimi, Reverb, Mailpit ve uygulama içi atomik <code>.env</code> düzenleyici hazır geliyor.</li>
-        <li><strong>8 proje türü ve dahili servisler:</strong> Sürükle-bırak proje ekleme ve monorepo algılama ile Laravel, PHP, Next.js, React (Vite), çoklu Node.js (20–26), Bun yanında Flutter (APK/AAB) ve Expo / React Native (Gradle APK) derleme desteği; MySQL (3306 port çakışma algılamalı), PostgreSQL, SQLite, Redis ve Meilisearch tek ekranda.</li>
-        <li><strong>Güvenlik ve arayüz detayı:</strong> Resmi indirmelerde SHA-256 doğrulaması, tüm servislerde <code>127.0.0.1</code> kısıtı, 5 dahili tema, yerel çevrimdışı fontlar ve sıkı CSP; CI tarafında <code>cargo test</code>, <code>clippy</code>, <code>cargo audit</code> ve <code>npm audit</code>.</li>
+        <li><strong>Web, mobil ve Android cihaz yönetimi:</strong> 8 proje türü (Laravel, PHP, Next.js, React, çoklu Node.js 20–26, Bun, Flutter, Expo) ile MySQL (3306 port çakışma algılamalı), PostgreSQL, SQLite, Redis ve Meilisearch tek ekranda; ayrıca kablosuz ADB eşleştirme, tek tıkla release/debug APK kurulumu ve <code>scrcpy</code> ile canlı ekran yansıtma / MP4 kayıt desteği var.</li>
+        <li><strong>Güvenlik ve arayüz detayı:</strong> Resmi indirmelerde SHA-256 doğrulaması, tüm servislerde <code>127.0.0.1</code> kısıtı, sıkı ADB girdi doğrulaması, 5 dahili tema, yerel çevrimdışı fontlar ve sıkı CSP; CI tarafında <code>cargo test</code>, <code>clippy</code>, <code>cargo audit</code> ve <code>npm audit</code>.</li>
       </ul>
       <em>Şu an özel depoda tutuyorum (v0.4.0), derleyip toparladığımda açık kaynak paylaşmak istiyorum.</em>
     </td>
